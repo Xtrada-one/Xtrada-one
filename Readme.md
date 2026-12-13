@@ -4,6 +4,7 @@
 Informatics Engineering (D3) student at Politeknik Negeri Semarang · GPA 3.67 · Semarang, Indonesia
 
 I build full-stack, cloud, and automation projects: an AWS security audit engine, CI/CD deployments on AWS, a log-triage app with local-LLM explanations, and a 9-module Odoo ERP prototype. 
+
 ---
 
 ## Featured projects
