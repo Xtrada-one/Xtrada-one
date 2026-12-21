@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=2496ED&width=500&lines=Software+Engineer+Intern;Cloud+%7C+DevOps+%7C+Security;Open+to+internship+(4-5+months))](https://git.io/typing-svg)
+![header](https://capsule-render.vercel.app/api?type=waving&color=2496ED&height=120&section=header)
 
 # Hi, I’m Yudhistira Alkautsar Susilo
 
