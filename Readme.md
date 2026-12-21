@@ -3,7 +3,7 @@
 **Software Engineer Intern** · Cloud, DevOps & Security
 Informatics Engineering (D3) student at Politeknik Negeri Semarang · GPA 3.67 · Semarang, Indonesia
 
-I build full-stack, cloud, and automation projects: an AWS security audit engine, CI/CD deployments on AWS, a log-triage app with local-LLM explanations, and a 9-module Odoo ERP prototype. 
+I build full-stack, cloud, and automation projects: an AWS security audit engine, CI/CD deployments on AWS, a log-triage app with local-LLM explanations, and a 9-module Odoo ERP prototype. Currently looking for a **software engineer internship (4–5 months)**.
 
 ---
 
@@ -14,6 +14,8 @@ I build full-stack, cloud, and automation projects: an AWS security audit engine
 | [**aimeos-cloud-deploy**](https://github.com/Xtrada-one/aimeos-cloud-deploy) | GitHub Actions CI/CD (lint, test, build, smoke test, SSH deploy) with health check and automatic rollback. Laravel/Aimeos on EC2 with 2 replicas, private RDS MySQL, least-privilege IAM. | AWS, Docker Compose, GitHub Actions |
 | [**soc-alert-triage**](https://github.com/Xtrada-one/soc-alert-triage) | Normalizes SSH, Nginx/Apache, Suricata, and Wazuh logs, applies 9 detection rules mapped to MITRE ATT&CK, and correlates alerts per IP into scored incidents. The local LLM only sees structured detection output, never raw logs. | Python, Flask, SQLite, Ollama |
 | [**titik-seduh-odoo**](https://github.com/Xtrada-one/titik-seduh-odoo) | Odoo ERP prototype for an SME coffee shop: Sales, Purchase, Inventory, Manufacturing (BOM), POS, Accounting, HCM, Recruitment, Website. Team lead of 3. | Odoo |
+| **POLARIS** (EdTech web & mobile) | Integrated Project-Based Learning (PBL) platform that streamlines master data management and real-time student milestone tracking at Polines. | Product Analysis, UI/UX, Full-Stack (Flutter, Next.js, MySQL) |
+| [**Paws & Whiskers**](https://github.com/ZyonDeClaus/Paw-Wisker) | 2D co-op puzzle-platformer for two players, where a cat and a mouse help each other reach the finish. Designed and built 4 levels, and handled engineering and troubleshooting during development. | Unity, C#, level design |
 
 **In development (private):**
 - **AWS Cloud Security Audit & Remediation** (final academic project): a workflow automation engine that inspects EC2, S3, IAM, and RDS configuration and runs automated remediation through trigger-action pipelines.
