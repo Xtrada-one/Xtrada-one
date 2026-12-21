@@ -31,6 +31,7 @@ I build full-stack, cloud, and automation projects: an AWS security audit engine
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
 ![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
+![Odoo](https://img.shields.io/badge/Odoo-714B67?style=for-the-badge&logo=odoo&logoColor=white)
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
@@ -40,8 +41,11 @@ I build full-stack, cloud, and automation projects: an AWS security audit engine
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-**Security & AI:** MITRE ATT&CK, CIS Benchmark, log analysis, Ollama, Gemini API
-**Business:** Odoo ERP, Business Model Canvas, TAM/SAM/SOM
+| Area | Tools & Skills |
+|---|---|
+| **Security** | MITRE ATT&CK, CIS Benchmark, Log Analysis |
+| **AI** | Ollama, Gemini API |
+| **Business** | Odoo ERP, Business Model Canvas, TAM/SAM/SOM |
 
 ---
 
