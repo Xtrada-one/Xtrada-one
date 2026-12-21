@@ -47,12 +47,14 @@ I build full-stack, cloud, and automation projects: an AWS security audit engine
 
 ## Highlights
 
-- Ranked **#6 of 22 teams**, BPC The Great Beyond 2026 (Universitas Padjadjaran)
-- Participant, BMC Inception 2026 (Universitas Gadjah Mada)
-- Full-Stack Engineer, KMIPN VIII 2026 (E-Government)
-- Bootcamp Cloud Engineer, Digital Skola (2026, ongoing)
-- CCNA: Switching, Routing, and Wireless Essentials, Cisco Networking Academy (May 2026)
-- ITBox Ethical Hacking Course Series (5 courses, 2026)
+| Category | Achievement | Organizer | Year |
+|---|---|---|---|
+| Competition | Ranked **#6 of 22 teams**, BPC The Great Beyond | Universitas Padjadjaran | 2026 |
+| Competition | Participant, BMC Inception | Universitas Gadjah Mada | 2026 |
+| Competition | Full-Stack Engineer, KMIPN VIII (E-Government) | KMIPN | 2026 |
+| Training | Bootcamp Cloud Engineer (ongoing) | Digital Skola | 2026 |
+| Certification | CCNA: Switching, Routing, and Wireless Essentials | Cisco Networking Academy | May 2026 |
+| Course | Ethical Hacking Course Series (5 courses) | ITBox | 2026 |
 
 ---
 
