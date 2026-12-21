@@ -1,5 +1,3 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=2496ED&height=120&section=header)
-
 # Hi, I’m Yudhistira Alkautsar Susilo
 
 **Software Engineer Intern** · Cloud, DevOps & Security
