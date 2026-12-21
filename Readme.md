@@ -1,3 +1,5 @@
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=2496ED&width=500&lines=Software+Engineer+Intern;Cloud+%7C+DevOps+%7C+Security;Open+to+internship+(4-5+months))](https://git.io/typing-svg)
+
 # Hi, I’m Yudhistira Alkautsar Susilo
 
 **Software Engineer Intern** · Cloud, DevOps & Security
